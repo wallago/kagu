@@ -18,9 +18,10 @@ writing sit on the thumbs, which keeps hold-tap timing out of the way. Some note
 
 - **rse**: numbers on the left, navigation on the right, Bluetooth profiles. **lwr**: symbols and
   the game switch.
-- **hyp**: held from the right outer thumb. Every key is sent with Ctrl+Alt+Shift+Super, for niri
-  bindings: workspaces, moving and focusing columns, window sizes. The HYP_[ HYP_\ HYP_] keys on
-  rse send the same.
+- **hyp**: held from the right outer thumb, for niri: workspaces, moving and focusing columns,
+  window sizes. Most keys are sent with Ctrl+Alt+Shift+Super for niri bindings; the workspace
+  numbers and H/L send plain Super, which niri binds by default. The HYP_[ HYP_\ HYP_] keys on
+  rse send Hyper too.
 
 ## Editing the keymap
 
