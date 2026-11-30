@@ -85,14 +85,14 @@ layer lwr
                 TO_GAME _     _          STAB   TAB    _
 
 // Hyper (Ctrl+Alt+Shift+Super) shortcuts for niri, held from the right
-// outer thumb; niri binds each one to an action. Left: workspaces 1-9 and 0
-// as a numpad, move column (top) and focus column (home) on the outer
-// columns, terminal (T) and launcher (D) below, consume/expel ([ ]) on the
-// thumbs. Right: arrows move the column (left, right) and the window inside
+// outer thumb; niri binds each one to an action. Left: slots 1-9 and 0 as
+// a numpad, move column to the monitor (, and . on top) and move column (H
+// and L) on the outer columns, terminal (T) and launcher (D) below,
+// consume/expel ([ ]) on the thumbs. Right: arrows move the column (left, right) and the window inside
 // it (up, down); C center, Q close, O overview, F maximize, R width preset,
 // V float, - and = width, W tabbed column, M fullscreen, P screenshot.
 layer hyp
-  HYP_LEFT  HYP_7  HYP_8  HYP_9  HYP_RIGHT      HYP_C      HYP_Q      HYP_UP     HYP_O      HYP_F
+  HYP_,     HYP_7  HYP_8  HYP_9  HYP_.          HYP_C      HYP_Q      HYP_UP     HYP_O      HYP_F
   HYP_H     HYP_4  HYP_5  HYP_6  HYP_L          HYP_R      HYP_LEFT   HYP_DOWN   HYP_RIGHT  HYP_V
   HYP_T     HYP_1  HYP_2  HYP_3  HYP_D          HYP_-      HYP_=      HYP_W      HYP_M      HYP_P
                    HYP_[  HYP_0  HYP_]          _          _          TRNS
