@@ -46,10 +46,11 @@ stem_od    = 6.50;    // tube outside diameter -- the post diameter with a colla
 cross_l    = 4.00;    // cross arm span      (datasheet 2-4.00 +/-0.05)
 cross_w    = 1.30;    // cross arm width     (datasheet 2-1.30 +/-0.03)
 
-boss_h     = 2.50;    // how far the boss reaches into the slot (3.52 available)
-boss_fit   = 0.10;    // boss diameter under the bore
-socket_fit = 0.05;    // added to both cross dimensions of the hole -- printed
-                      // and confirmed a firm fit; 0.15 was loose
+boss_h     = 3.00;    // how far the boss reaches into the slot (3.52 available);
+                      // deeper = more cross to grip. Seat height is unchanged.
+boss_fit   = 0.05;    // boss diameter under the bore
+socket_fit = 0.00;    // added to both cross dimensions of the hole -- 0.15 was
+                      // loose, 0.05 still let the riser walk off while typing
 cross_over = 0.10;    // hole past the shoulder, so the rim seats before the cross
 web        = 0.40;    // roof over the cross hole: two 0.2 layers
 
