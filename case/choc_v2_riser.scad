@@ -27,7 +27,7 @@ stem_down = tilt > 0; // print orientation: true stands it on the MX stem tip
 // ---------------------------------------------------------------------------
 cap_cross_l = 4.10;   // arm length
 cap_cross_w = 1.17;   // arm width
-cap_fit     = 0.05;   // added to both: printed caps were a touch loose
+cap_fit     = 0.025;  // added to both: 0 was a touch loose, 0.05 too tight
 stem_h      = 3.60;   // male stem, standing off the post top
 lead_in     = 0.10;   // chamfer on the socket mouth and on the stem tip
 
