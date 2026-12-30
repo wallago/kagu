@@ -27,11 +27,11 @@ stem_down = tilt > 0; // print orientation: true stands it on the MX stem tip
 // ---------------------------------------------------------------------------
 cap_cross_l = 4.10;   // arm length
 cap_cross_w = 1.17;   // arm width
-cap_fit     = tilt == 0 ? -0.036 : azimuth % 90 == 0 ? -0.038 : -0.040;
+cap_fit     = tilt == 0 ? -0.036 : azimuth % 90 == 0 ? -0.037 : -0.040;
                       // added to both, from test prints: straight -0.036
                       // (-0.035 tight, -0.040 loose); tilted ones print on
                       // the stem tip and want less: diagonal -0.040,
-                      // square -0.038 (-0.039 loose)
+                      // square -0.037 (after -0.038 and -0.039)
 stem_h      = 3.60;   // male stem, standing off the post top
 lead_in     = 0.10;   // chamfer on the socket mouth and on the stem tip
 
